@@ -30,9 +30,10 @@
 |---|---|---|---|---|---|---|
 | workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.0 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 前三轮未达准入；0.4.0逐场协议尚未试用 |
 | story-event-and-mystery-design | 核心事件与悬疑设计 | 0.1.0 | Draft | Active | skills/specialized/story-event-and-mystery-design/SKILL.md | 初始封装，未验证、未接入章节工作流 |
-
 | workflow-character-design | 人物体系与行动设计 | 0.1.0 | Draft | Active | skills/workflows/workflow-character-design/SKILL.md | 初始封装，未验证、未接入 |
 | workflow-emotional-architecture | 情绪架构与关系体验 | 0.1.0 | Draft | Active | skills/workflows/workflow-emotional-architecture/SKILL.md | 初始封装，未验证、未接入 |
 | literary-narrative-realization | 文学叙述与首读体验 | 0.1.0 | Draft | Active | skills/specialized/literary-narrative-realization/SKILL.md | 初始封装，未验证、未接入 |
+| chapter-sequence-and-field-events | 连续章节与现场事件设计 | 0.1.0 | Draft | Active | skills/specialized/chapter-sequence-and-field-events/SKILL.md | 未验证、未接入 |
+| professional-continuity-audit | 专业可行性与连续性审计 | 0.1.0 | Draft | Active | skills/specialized/professional-continuity-audit/SKILL.md | 未验证、未接入 |
 
 候选模块只有在完成隔离真实任务试用、输入输出与边界验证、回归评测后，才可申请提升成熟度；项目级采用仍须锁定精确Commit SHA并经项目批准。
