@@ -28,7 +28,7 @@
 
 | Skill ID | 名称 | 版本 | 成熟度 | 生命周期 | 入口路径 | 状态 |
 |---|---|---|---|---|---|---|
-| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.0 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 前三轮未达准入；0.4.0逐场协议尚未试用 |
+| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.1 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 前三轮未达准入；0.4.0逐场协议尚未试用 |
 | story-event-and-mystery-design | 核心事件与悬疑设计 | 0.1.1 | Draft | Active | skills/specialized/story-event-and-mystery-design/SKILL.md | 初始封装，未验证、未接入章节工作流 |
 | workflow-character-design | 人物体系与行动设计 | 0.1.1 | Draft | Active | skills/workflows/workflow-character-design/SKILL.md | 初始封装，未验证、未接入 |
 | workflow-emotional-architecture | 情绪架构与关系体验 | 0.1.1 | Draft | Active | skills/workflows/workflow-emotional-architecture/SKILL.md | 初始封装，未验证、未接入 |
@@ -41,6 +41,6 @@
 | foreshadowing-and-promise-lifecycle | 伏笔与悬念生命周期 | 0.1.1 | Draft | Active | skills/specialized/foreshadowing-and-promise-lifecycle/SKILL.md | 未验证、未接入 |
 | workflow-literary-revision | 文学择优修订与版本保护 | 0.1.1 | Draft | Active | skills/workflows/workflow-literary-revision/SKILL.md | 未验证、未接入 |
 | workflow-creative-method-research | 创作方法研发与评审治理 | 0.1.1 | Draft | Active | skills/workflows/workflow-creative-method-research/SKILL.md | 未验证、未接入 |
-| novel-project-orchestrator | 小说项目总控 | 0.1.0 | Draft | Active | skills/orchestrator/novel-project-orchestrator/SKILL.md | 调度契约已封装，未验证 |
+| novel-project-orchestrator | 小说项目总控 | 0.1.1 | Draft | Active | skills/orchestrator/novel-project-orchestrator/SKILL.md | 调度契约已封装，未验证 |
 
 候选模块只有在完成隔离真实任务试用、输入输出与边界验证、回归评测后，才可申请提升成熟度；项目级采用仍须锁定精确Commit SHA并经项目批准。
