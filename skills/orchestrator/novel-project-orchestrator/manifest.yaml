@@ -12,9 +12,9 @@ scope:
   includes: ["任务调度及交接"]
   excludes: ["越权批准或覆盖冻结正文", "冒称实际验证"]
 inputs:
-  required: ["项目授权、锁定清单、事实快照及任务"]
+  required: ["项目授权","锁定清单","事实快照","任务"]
   optional: ["已锁定的相关上游产物"]
-outputs: ["调度计划、实际调用收据、产物身份、冲突及门禁状态", "实际调用收据"]
+outputs: ["调度计划","实际调用收据","产物身份","冲突","门禁状态"]
 compatibility:
   orchestrator: "不适用：本模块为总控"
 evidence:
