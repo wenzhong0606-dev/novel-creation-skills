@@ -1,0 +1,13 @@
+id: professional-continuity-audit
+name: 专业可行性与连续性审计
+version: 0.1.0
+maturity: draft
+lifecycle: active
+layer: specialized
+entrypoint: SKILL.md
+inputs: [项目授权, 正式事实, 任务设计]
+outputs: [专项审计或设计产物, 调用收据]
+dependencies: []
+evidence:
+  evaluations: [evaluations/README.md]
+last_reviewed: 2026-12-01
