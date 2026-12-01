@@ -1,6 +1,6 @@
 id: workflow-longform-chapter-creation
 name: 长篇小说章节创作与首稿验收
-version: 0.1.0
+version: 0.2.0
 maturity: draft
 lifecycle: active
 layer: workflow
@@ -43,7 +43,8 @@ compatibility:
   project_profile: "必须读取项目适配文件；不得把本Skill的通用方法覆盖项目已批准规则"
 evidence:
   projects:
-    - "《穿越》：提供设计输入和失败样本；尚未使用本Skill生成正文"
+    - "《穿越》：0.1.0于2026-12-01完成一次隔离真实任务试用，首稿未达九维准入；0.2.0为失败归因后的候选修订，尚未执行"
   evaluations:
     - "evaluations/README.md"
+    - "《穿越》项目试用报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0-first-run.md"
 last_reviewed: 2026-12-01

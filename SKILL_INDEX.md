@@ -1,6 +1,6 @@
 # SKILL_INDEX｜通用小说创作 Skill 索引
 
-> 仓库快照版本：0.1.0｜更新：2026-11-26
+> 仓库快照版本：0.1.1｜更新：2026-12-01
 > 权威仓库：wenzhong0606-dev/novel-creation-skills
 
 ## 当前可调用模块
@@ -28,6 +28,6 @@
 
 | Skill ID | 名称 | 版本 | 成熟度 | 生命周期 | 入口路径 | 状态 |
 |---|---|---|---|---|---|---|
-| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.1.0 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 设计草案；尚未经过本Skill真实任务验证 |
+| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.2.0 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 0.1.0首轮试用未达标；0.2.0为失败归因后的候选修订，尚未执行 |
 
 候选模块只有在完成隔离真实任务试用、输入输出与边界验证、回归评测后，才可申请提升成熟度；项目级采用仍须锁定精确Commit SHA并经项目批准。
