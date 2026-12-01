@@ -1,6 +1,6 @@
 id: workflow-literary-revision
 name: 文学择优修订与版本保护
-version: 0.1.2
+version: 0.1.3
 maturity: draft
 lifecycle: active
 layer: workflow
