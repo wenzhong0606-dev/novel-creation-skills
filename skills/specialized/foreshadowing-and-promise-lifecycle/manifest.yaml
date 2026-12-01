@@ -12,9 +12,9 @@ scope:
   includes: ["伏笔及承诺回收"]
   excludes: ["越权批准或覆盖冻结正文", "冒称实际验证"]
 inputs:
-  required: ["正式正文、后台真相、阶段规划及知情"]
+  required: ["正式正文","后台真相","阶段规划","知情"]
   optional: ["已锁定的相关上游产物"]
-outputs: ["伏笔账本、回收证据、窗口及未兑现风险", "实际调用收据"]
+outputs: ["伏笔账本","回收证据","窗口","未兑现风险","实际调用收据"]
 compatibility:
   orchestrator: "由项目锁定总控按任务调度；实际兼容待验证"
 evidence:
