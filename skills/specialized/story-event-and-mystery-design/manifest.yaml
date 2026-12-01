@@ -1,6 +1,6 @@
 id: story-event-and-mystery-design
 name: 核心事件与悬疑设计
-version: 0.1.0
+version: 0.1.1
 maturity: draft
 lifecycle: active
 layer: specialized
@@ -8,10 +8,10 @@ entrypoint: SKILL.md
 description: 为小说构思和章节设计提供异质事件发散、实际回报、世界驱动及公平谜题设计。
 inputs:
   required: [任务授权, 读者期待, 正式事实与人物状态, 世界规则, 近期事件模式]
-outputs: [事件设计卡, 候选比较, 调用收据]
+outputs: [事件设计卡, 多层候选比较, 候选设定及审批状态, 回报承载记录, 主线反馈及证据身份, 调用收据]
 dependencies: []
 compatibility:
-  workflow: "上游专项；章节工作流0.4.0未接入，项目批准后锁定调用"
+  workflow: "上游专项；总控按锁定契约调度，实际集成未验证"
 evidence:
   evaluations: [evaluations/README.md]
 last_reviewed: 2026-12-01
