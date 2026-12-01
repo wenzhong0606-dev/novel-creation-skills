@@ -12,9 +12,9 @@ scope:
   includes: ["长期人物及关系演进"]
   excludes: ["越权批准或覆盖冻结正文", "冒称实际验证"]
 inputs:
-  required: ["人物档案、阶段规划、关系知情及时间轴"]
+  required: ["人物档案","阶段规划","关系知情","时间轴"]
   optional: ["已锁定的相关上游产物"]
-outputs: ["人物关系账本、成长依据、双方需求及盲区", "实际调用收据"]
+outputs: ["人物关系账本","成长依据","双方需求","盲区","实际调用收据"]
 compatibility:
   orchestrator: "由项目锁定总控按任务调度；实际兼容待验证"
 evidence:
