@@ -1,6 +1,6 @@
 id: workflow-longform-chapter-creation
 name: 长篇小说章节创作与首稿验收
-version: 0.3.0
+version: 0.4.0
 maturity: draft
 lifecycle: active
 layer: workflow
@@ -36,6 +36,7 @@ outputs:
   - 章节事件设计与人物目标/阻碍/选择方案
   - 章节任务卡、场景结构及场景篇幅预算
   - 主要人物声音样本与去标签检查记录
+  - 逐场景首次输出锁定与预算执行记录
   - 完整首稿及不可覆盖的冻结身份记录
   - 按项目标准完成的逐维评价与篇幅/场景门禁
   - 独立连续性/证据/权限检查
@@ -47,7 +48,8 @@ compatibility:
 evidence:
   projects:
     - "《穿越》：0.1.0于2026-12-01完成一次隔离试用，首稿4.46、5/9，未达准入"
-    - "《穿越》：0.2.0于2026-12-01完成一次隔离试用，首稿1,639汉字，4.21、0/9，未达准入；0.3.0依据两轮失败归因修订，尚未执行"
+    - "《穿越》：0.2.0于2026-12-01完成一次隔离试用，首稿1,639汉字，4.21、0/9，未达准入；0.3.0已试用未通过"
+    - "《穿越》：0.3.0首稿2,584汉字，4.445、5/9，场景预算失败；0.4.0尚未验证"
   evaluations:
     - "evaluations/README.md"
     - "《穿越》0.1.0报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0-first-run.md"
