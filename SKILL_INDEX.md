@@ -35,5 +35,9 @@
 | literary-narrative-realization | 文学叙述与首读体验 | 0.1.0 | Draft | Active | skills/specialized/literary-narrative-realization/SKILL.md | 初始封装，未验证、未接入 |
 | chapter-sequence-and-field-events | 连续章节与现场事件设计 | 0.1.0 | Draft | Active | skills/specialized/chapter-sequence-and-field-events/SKILL.md | 未验证、未接入 |
 | professional-continuity-audit | 专业可行性与连续性审计 | 0.1.0 | Draft | Active | skills/specialized/professional-continuity-audit/SKILL.md | 未验证、未接入 |
+| workflow-longform-story-planning | 长篇故事与单元规划 | 0.1.0 | Draft | Active | skills/workflows/workflow-longform-story-planning/SKILL.md | 未验证、未接入 |
+| longitudinal-character-development | 长期人物成长与关系演进 | 0.1.0 | Draft | Active | skills/specialized/longitudinal-character-development/SKILL.md | 未验证、未接入 |
+| world-timeline-and-return-continuity | 多世界时间与回访连续性 | 0.1.0 | Draft | Active | skills/specialized/world-timeline-and-return-continuity/SKILL.md | 未验证、未接入 |
+| foreshadowing-and-promise-lifecycle | 伏笔与悬念生命周期 | 0.1.0 | Draft | Active | skills/specialized/foreshadowing-and-promise-lifecycle/SKILL.md | 未验证、未接入 |
 
 候选模块只有在完成隔离真实任务试用、输入输出与边界验证、回归评测后，才可申请提升成熟度；项目级采用仍须锁定精确Commit SHA并经项目批准。
