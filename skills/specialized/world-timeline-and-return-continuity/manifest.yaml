@@ -12,9 +12,9 @@ scope:
   includes: ["三时钟及回访因果"]
   excludes: ["越权批准或覆盖冻结正文", "冒称实际验证"]
 inputs:
-  required: ["世界规则、时间轴、角色经历及跨世界事件"]
+  required: ["世界规则","时间轴","角色经历","跨世界事件"]
   optional: ["已锁定的相关上游产物"]
-outputs: ["三时钟映射、回访账本、因果依赖及阻塞", "实际调用收据"]
+outputs: ["三时钟映射","回访账本","因果依赖","阻塞","实际调用收据"]
 compatibility:
   orchestrator: "由项目锁定总控按任务调度；实际兼容待验证"
 evidence:
