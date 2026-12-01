@@ -1,0 +1,13 @@
+id: workflow-longform-story-planning
+name: 长篇故事与单元规划
+version: 0.1.0
+maturity: draft
+lifecycle: active
+layer: workflow
+entrypoint: SKILL.md
+inputs: [项目授权, 正式事实, 相关规划与档案]
+outputs: [规划或档案产物, 调用收据]
+dependencies: []
+evidence:
+  evaluations: [evaluations/README.md]
+last_reviewed: 2026-12-01
