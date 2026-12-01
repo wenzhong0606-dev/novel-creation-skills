@@ -1,6 +1,6 @@
 # 创作方法研发与评审治理
 Skill ID: workflow-creative-method-research
-版本0.1.2 | Draft | Active（未启用）
+版本0.1.3 | Draft | Active（未启用）
 ## 输入与触发
 能力缺口、历史证据、待检验方法、项目标准、授权实验范围。区分普通优化、首稿生成验证、方法因果实验。
 ## 执行
