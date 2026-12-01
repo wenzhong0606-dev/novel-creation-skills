@@ -1,17 +1,18 @@
 id: workflow-longform-chapter-creation
 name: 长篇小说章节创作与首稿验收
-version: 0.2.0
+version: 0.3.0
 maturity: draft
 lifecycle: active
 layer: workflow
-description: 将项目状态恢复、事件设计、人物行动、九维前置构思、完整章节首稿生成、冻结与独立验收组织为可复用工作流。
+description: 将项目状态恢复、事件设计、人物行动、篇幅与场景预算、九维前置构思、完整章节首稿生成、冻结与独立验收组织为可复用工作流。
 entrypoint: SKILL.md
 scope:
   includes:
     - 长篇小说章节任务分析与创作前置条件核对
     - 以人物目标、事件、阻碍、选择和后果设计章节
     - 人物主动性、人物声音与关系变化设计
-    - 场景组织、节奏变化与阶段性阅读回报设计
+    - 按项目篇幅口径进行章节总量与场景字数预算
+    - 场景完整性、节奏变化与阶段性阅读回报设计
     - 按项目批准的文学标准进行前置设计和首稿生成
     - 首稿冻结、独立评价、连续性检查和失败归因
   excludes:
@@ -25,6 +26,7 @@ inputs:
     - 当前项目批准的质量标准与相关决策
     - 当前章节任务、接续位置或经批准的事件目标
     - 相关前文、人物状态、线索状态和时间因果资料
+    - 项目篇幅目标、计数口径及短章例外规则（如有）
   optional:
     - 最近章节的结构模式与阅读回报记录
     - 人物、关系、伏笔和单元档案
@@ -32,9 +34,10 @@ inputs:
 outputs:
   - 项目恢复与资料完整性报告
   - 章节事件设计与人物目标/阻碍/选择方案
-  - 章节任务卡与场景结构
+  - 章节任务卡、场景结构及场景篇幅预算
+  - 主要人物声音样本与去标签检查记录
   - 完整首稿及不可覆盖的冻结身份记录
-  - 按项目标准完成的逐维评价
+  - 按项目标准完成的逐维评价与篇幅/场景门禁
   - 独立连续性/证据/权限检查
   - 首稿失败归因与方法反馈
 dependencies: []
@@ -43,8 +46,10 @@ compatibility:
   project_profile: "必须读取项目适配文件；不得把本Skill的通用方法覆盖项目已批准规则"
 evidence:
   projects:
-    - "《穿越》：0.1.0于2026-12-01完成一次隔离真实任务试用，首稿未达九维准入；0.2.0为失败归因后的候选修订，尚未执行"
+    - "《穿越》：0.1.0于2026-12-01完成一次隔离试用，首稿4.46、5/9，未达准入"
+    - "《穿越》：0.2.0于2026-12-01完成一次隔离试用，首稿1,639汉字，4.21、0/9，未达准入；0.3.0依据两轮失败归因修订，尚未执行"
   evaluations:
     - "evaluations/README.md"
-    - "《穿越》项目试用报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0-first-run.md"
+    - "《穿越》0.1.0报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0-first-run.md"
+    - "《穿越》0.2.0报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0.2-first-run.md"
 last_reviewed: 2026-12-01
