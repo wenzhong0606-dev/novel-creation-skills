@@ -5,9 +5,18 @@ maturity: draft
 lifecycle: active
 layer: workflow
 entrypoint: SKILL.md
-inputs: [项目授权, 正式前文, 相关设计输入]
-outputs: [专项设计产物, 调用收据]
 dependencies: []
-evidence:
-  evaluations: [evaluations/README.md]
 last_reviewed: 2026-12-01
+description: "人物目标、选择与关系反馈；不批准项目事实或覆盖冻结正文。"
+scope:
+  includes: ["人物目标、选择与关系反馈"]
+  excludes: ["越权批准或覆盖冻结正文", "冒称实际验证"]
+inputs:
+  required: ["正式人物经历、关系、知情、资源及授权事件"]
+  optional: ["已锁定的相关上游产物"]
+outputs: ["行动卡（欲望、边界、替代、代价、拒绝路径、关系反馈、声部）", "实际调用收据"]
+compatibility:
+  orchestrator: "由项目锁定总控按任务调度；实际兼容待验证"
+evidence:
+  projects: []
+  evaluations: [evaluations/README.md]
