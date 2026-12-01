@@ -1,6 +1,6 @@
 # 情绪架构与关系体验
 Skill ID: workflow-emotional-architecture
-版本0.1.1 | Draft | Active（未启用）
+版本0.1.2 | Draft | Active（未启用）
 ## 职责与触发
 情绪架构与关系体验任务或章节前置设计存在对应缺口时调用；轻量校对不强制调用。项目规则优先，不改变正式事实或冻结稿。
 ## 方法与输出
