@@ -1,6 +1,6 @@
 id: workflow-longform-chapter-creation
 name: 长篇小说章节创作与首稿验收
-version: 0.4.1
+version: 0.4.2
 maturity: draft
 lifecycle: active
 layer: workflow
