@@ -1,0 +1,9 @@
+# 路由与交接
+模块ID以锁定清单为准。以下为调度逻辑，不是自动运行代码。
+- 长篇/单元：workflow-longform-story-planning 主责；按需调用 story-event-and-mystery-design、workflow-character-design、workflow-emotional-architecture、longitudinal-character-development、world-timeline-and-return-continuity、foreshadowing-and-promise-lifecycle。产物为批准或候选路线、单元卡、档案。
+- 章节首次生成：workflow-longform-chapter-creation 主责；新核心事件或同构风险触发 story-event-and-mystery-design；重要人物行动与情绪目标分别触发 workflow-character-design、workflow-emotional-architecture；正文生成前 literary-narrative-realization；连续结构或现场调查触发 chapter-sequence-and-field-events；事实、专业、权限复杂时 professional-continuity-audit；涉及长期状态、跨世界或伏笔则调用对应专项或消费已核验档案。上述判断在设计冻结前完成。未触发须说明；独立严谨性始终执行。
+- 普通优化：workflow-literary-revision 主责，按诊断选择事件、人物、情绪、文学、连续性等模块；保留基线，另存候选。
+- 方法实验/盲审：workflow-creative-method-research 主责，预登记后调用相应生成或修订工作流；隔离失败明确记录。
+- 状态恢复/轻量校对：只读取必要权威资料；不强制文学设计，不越权生成。
+## 交接
+每项产物带任务ID、输入快照、模块版本、事实/候选/未知标签、输出路径或文本身份、检查结果。人物与情绪允许双向反馈，事件变更须重核相关事实与预算。总控处理冲突，专项不直接修改其他模块产物。冻结后反馈仅进入评审或另存优化。未覆盖的新立项/类型扩展等任务标记能力缺口，不宣称架构全部实现。
