@@ -1,6 +1,6 @@
 # 连续章节与现场事件设计
 Skill ID: chapter-sequence-and-field-events
-版本0.1.3 | Draft | Active（未启用）
+版本0.1.4 | Draft | Active（未启用）
 ## 输入与触发
 连续章节正式正文、任务卡、场景预算、近期事件及情绪轨迹。新章节设计、连续章节复核或现场调查同构时调用；单章任务不擅自修改前文。
 ## 执行
