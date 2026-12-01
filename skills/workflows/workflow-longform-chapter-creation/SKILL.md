@@ -89,6 +89,17 @@
 
 ## 6. 执行流程
 
+### 参考文件读取地图
+
+按任务读取必要参考，不要求每次机械加载全部文件：
+- 阶段2、4：references/event-and-reader-reward-design.md，设计事件价值、人物选择和实际回报。
+- 阶段3：references/character-agency-and-voice.md，检查人物目标、主角贡献和声部差异。
+- 阶段4：references/scene-rhythm-and-variation.md，检查场景任务、连续章节同构和收束类型。
+- 阶段5：references/nine-dimension-first-draft-design.md，把项目评分标准转化为生成前的文本体验设计。
+- 阶段0、6、8：references/continuity-and-evidence-boundaries.md，管理后台事实、人物知情、证据、权限与专业边界。
+- 阶段7—9：references/freeze-review-and-diagnosis.md，冻结首稿、执行评价并定位生成失败环节。
+- 章节设计使用templates/chapter-design-card.md；首稿评价使用templates/first-draft-evaluation.md。
+
 ### 阶段0：恢复项目与方法
 
 按项目启动入口指定的顺序读取权威状态、全局规则、核心目标、质量标准、相关决策、方法档案和前文。记录实际读取的文件路径、版本/commit及缺失项。若项目有专属配置，读取后再应用通用方法。
