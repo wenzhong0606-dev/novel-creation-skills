@@ -1,6 +1,6 @@
 # 多世界时间与回访连续性
 Skill ID: world-timeline-and-return-continuity
-版本0.1.1 | Draft | Active（未启用）
+版本0.1.2 | Draft | Active（未启用）
 ## 职责
 对应长篇规划或档案更新任务时调用；单章默认消费上游产物；长期状态变化由总控按需重核。项目授权优先。
 ## 执行方法
