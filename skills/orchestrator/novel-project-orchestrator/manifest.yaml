@@ -1,0 +1,13 @@
+id: novel-project-orchestrator
+name: 小说项目总控
+version: 0.1.0
+maturity: draft
+lifecycle: active
+layer: orchestrator
+entrypoint: SKILL.md
+inputs: [项目授权, 锁定清单, 项目事实快照, 任务]
+outputs: [调度计划, 调用收据, 任务产物]
+dependencies: []
+evidence:
+  evaluations: [evaluations/README.md]
+last_reviewed: 2026-12-01
