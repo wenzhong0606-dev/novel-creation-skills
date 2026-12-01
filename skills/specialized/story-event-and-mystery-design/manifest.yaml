@@ -5,13 +5,18 @@ maturity: draft
 lifecycle: active
 layer: specialized
 entrypoint: SKILL.md
-description: 为小说构思和章节设计提供异质事件发散、实际回报、世界驱动及公平谜题设计。
-inputs:
-  required: [任务授权, 读者期待, 正式事实与人物状态, 世界规则, 近期事件模式]
-outputs: [事件设计卡, 多层候选比较, 候选设定及审批状态, 回报承载记录, 主线反馈及证据身份, 调用收据]
 dependencies: []
-compatibility:
-  workflow: "上游专项；总控按锁定契约调度，实际集成未验证"
-evidence:
-  evaluations: [evaluations/README.md]
 last_reviewed: 2026-12-01
+description: "核心事件、世界耦合及谜题；不批准项目事实或覆盖冻结正文。"
+scope:
+  includes: ["核心事件、世界耦合及谜题"]
+  excludes: ["越权批准或覆盖冻结正文", "冒称实际验证"]
+inputs:
+  required: ["授权、正式事实、任务、人物及世界约束"]
+  optional: ["已锁定的相关上游产物"]
+outputs: ["事件设计卡、多层候选、候选设定审批、回报及主线反馈", "实际调用收据"]
+compatibility:
+  orchestrator: "由项目锁定总控按任务调度；实际兼容待验证"
+evidence:
+  projects: []
+  evaluations: [evaluations/README.md]
