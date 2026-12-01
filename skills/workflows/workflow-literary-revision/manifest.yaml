@@ -1,0 +1,13 @@
+id: workflow-literary-revision
+name: 文学择优修订与版本保护
+version: 0.1.0
+maturity: draft
+lifecycle: active
+layer: workflow
+entrypoint: SKILL.md
+inputs: [项目授权, 基线与证据, 任务标准]
+outputs: [决策记录, 证据产物, 调用收据]
+dependencies: []
+evidence:
+  evaluations: [evaluations/README.md]
+last_reviewed: 2026-12-01
