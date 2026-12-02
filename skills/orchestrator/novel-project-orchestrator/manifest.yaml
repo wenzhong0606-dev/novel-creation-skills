@@ -1,12 +1,12 @@
 id: novel-project-orchestrator
 name: 小说项目总控
-version: 0.1.2
+version: 0.1.3
 maturity: draft
 lifecycle: active
 layer: orchestrator
 entrypoint: SKILL.md
 dependencies: []
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-02
 description: "任务调度及交接；不批准项目事实或覆盖冻结正文。"
 scope:
   includes: ["任务调度及交接"]
