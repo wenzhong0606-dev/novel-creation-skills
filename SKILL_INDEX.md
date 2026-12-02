@@ -28,7 +28,7 @@
 
 | Skill ID | 名称 | 版本 | 成熟度 | 生命周期 | 入口路径 | 状态 |
 |---|---|---|---|---|---|---|
-| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.3 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 前三轮未达准入；0.4.0逐场协议尚未试用 |
+| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.4 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 0.1.0—0.3.0三轮未达准入；0.4.0 S02失败；0.4.4场景必要性门禁待回归 |
 | story-event-and-mystery-design | 核心事件与悬疑设计 | 0.1.2 | Draft | Active | skills/specialized/story-event-and-mystery-design/SKILL.md | 初始封装，候选调度契约已建立，实际集成未验证 |
 | workflow-character-design | 人物体系与行动设计 | 0.1.2 | Draft | Active | skills/workflows/workflow-character-design/SKILL.md | 初始封装，候选调度契约已建立，实际集成未验证 |
 | workflow-emotional-architecture | 情绪架构与关系体验 | 0.1.2 | Draft | Active | skills/workflows/workflow-emotional-architecture/SKILL.md | 初始封装，候选调度契约已建立，实际集成未验证 |
