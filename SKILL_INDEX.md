@@ -1,17 +1,19 @@
 # SKILL_INDEX｜通用小说创作 Skill 索引
 
-> 仓库快照版本：0.1.2｜更新：2026-12-01
+> 仓库快照版本：0.1.2｜更新：2026-12-03
 > 权威仓库：wenzhong0606-dev/novel-creation-skills
 
-## 当前可调用模块
+## 项目内受控可调用模块
 
-**目前没有正式发布或可默认调用的Skill模块。**
-
-架构、治理和集成规范是体系文档，不是可直接调用的Skill。下列候选仅为Draft，不得登记为已启用或成熟模块。
+以下模块只在已批准项目范围内，按精确Commit SHA手工加载和执行；不代表跨项目Stable、ChatGPT原生自动调用或无条件默认启用。
 
 | Skill ID | 名称 | 版本 | 成熟度 | 生命周期 | 入口路径 | 状态 |
 |---|---|---|---|---|---|---|
-| — | 暂无 | — | — | — | — | 尚未开发 |
+| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.5 | Experimental | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 《穿越》项目内受控使用；人工调度、任务留痕、冻结与回滚；跨项目Stable未成立 |
+
+## 跨项目Stable / 默认调用模块
+
+目前暂无。
 
 ## 体系与治理文档
 
@@ -28,7 +30,6 @@
 
 | Skill ID | 名称 | 版本 | 成熟度 | 生命周期 | 入口路径 | 状态 |
 |---|---|---|---|---|---|---|
-| workflow-longform-chapter-creation | 长篇小说章节创作与首稿验收 | 0.4.4 | Draft | Active | skills/workflows/workflow-longform-chapter-creation/SKILL.md | 0.1.0—0.3.0三轮未达准入；0.4.0 S02失败；0.4.4场景必要性门禁待回归 |
 | story-event-and-mystery-design | 核心事件与悬疑设计 | 0.1.2 | Draft | Active | skills/specialized/story-event-and-mystery-design/SKILL.md | 初始封装，候选调度契约已建立，实际集成未验证 |
 | workflow-character-design | 人物体系与行动设计 | 0.1.2 | Draft | Active | skills/workflows/workflow-character-design/SKILL.md | 初始封装，候选调度契约已建立，实际集成未验证 |
 | workflow-emotional-architecture | 情绪架构与关系体验 | 0.1.2 | Draft | Active | skills/workflows/workflow-emotional-architecture/SKILL.md | 初始封装，候选调度契约已建立，实际集成未验证 |

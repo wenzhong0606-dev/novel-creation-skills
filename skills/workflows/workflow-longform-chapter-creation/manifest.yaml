@@ -1,7 +1,7 @@
 id: workflow-longform-chapter-creation
 name: 长篇小说章节创作与首稿验收
-version: 0.4.4
-maturity: draft
+version: 0.4.5
+maturity: experimental
 lifecycle: active
 layer: workflow
 description: 将项目状态恢复、事件设计、人物行动、场景必要性分类、必要节拍与预算推导、九维前置构思、逐场首次生成、冻结与独立验收组织为可复用工作流。
@@ -53,10 +53,10 @@ evidence:
   projects:
     - "《穿越》：0.1.0于2026-12-01完成一次隔离试用，首稿4.46、5/9，未达准入"
     - "《穿越》：0.2.0于2026-12-01完成一次隔离试用，首稿1,639汉字，4.21、0/9，未达准入；0.3.0已试用未通过"
-    - "《穿越》：0.3.0首稿2,584汉字，4.445、5/9，场景预算失败；0.4.0 S02首稿856汉字、预算门禁失败、作者侧4.13/0/9；0.4.4新增场景必要性分类门禁，行为回归待执行"
+    - "《穿越》：0.3.0首稿2,584汉字，4.445、5/9，场景预算失败。0.4.4真实首稿试用E16-044：3,316字、4.370、2/9；AA01：2,919字、4.400、2/9；I01：2,747字、4.481、3/9。I01后续R5修订稿作者侧4.563、9/9，不计为首稿通过。SNG-01手工正反分类7/7；90/90静态映射、14/14 Manifest解析通过；R01—R09整包行为回归未通过，S03未执行。0.4.5获准在《穿越》项目内受控用于真实创作，不代表跨项目Stable或首稿文学准入通过。"
   evaluations:
     - "evaluations/README.md"
     - "《穿越》0.1.0报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0-first-run.md"
     - "《穿越》0.2.0报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0.2-first-run.md"
     - "《穿越》0.3.0报告：wenzhong0606-dev/chuanyue/skills/chuanyue-writing-engine/evaluations/022-v2.0.3-first-run.md"
-last_reviewed: 2026-12-02
+last_reviewed: 2026-12-03
